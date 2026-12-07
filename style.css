@@ -1,0 +1,152 @@
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    line-height: 1.8;
+    margin: 0 auto;
+    padding: 30px;
+    max-width: 850px;
+    background-color: #f9f9f9;
+    color: #222222;
+}
+
+center:first-of-type {
+    background-color: #ffffff;
+    padding: 25px;
+    border: 1px solid #dddddd;
+    border-top: 5px solid #2b547e;
+    border-radius: 6px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    color: #2b547e;
+    font-size: 26px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+center:first-of-type a {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #2b547e;
+    color: #ffffff;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-size: 14px;
+    margin: 0 5px;
+}
+
+center:first-of-type a:hover {
+    background-color: #1d3c5c;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #cccccc;
+    margin: 25px 0;
+}
+
+h2 {
+    color: #2b547e;
+    font-size: 21px;
+    border-bottom: 2px solid #2b547e;
+    padding-bottom: 6px;
+    margin-top: 30px;
+}
+
+h3 {
+    color: #333333;
+    font-size: 18px;
+    margin-top: 22px;
+}
+
+h4 {
+    color: #444444;
+    font-size: 16px;
+    margin-top: 18px;
+    margin-bottom: 8px;
+}
+
+p {
+    margin-bottom: 14px;
+    text-align: justify;
+}
+
+center:first-of-type p {
+    text-align: center;
+    margin-bottom: 0;
+}
+
+pre {
+    background-color: #272822;
+    color: #f8f8f2;
+    padding: 15px;
+    border-radius: 5px;
+    overflow-x: auto;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 14px;
+    line-height: 1.5;
+    text-align: left;
+}
+
+ul {
+    padding-right: 25px;
+    margin-bottom: 15px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background-color: #ffffff;
+}
+
+th, td {
+    border: 1px solid #cccccc;
+    padding: 12px;
+    text-align: right;
+}
+
+th {
+    background-color: #2b547e;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f5f8;
+}
+
+center table {
+    width: auto;
+    margin: 15px auto;
+}
+
+center table td {
+    text-align: center;
+    background-color: #eef3f8;
+    border-color: #b8cce4;
+}
+
+ol {
+    padding-left: 25px;
+    font-size: 14px;
+    color: #444444;
+}
+
+ol li {
+    margin-bottom: 10px;
+}
+
+ol a {
+    color: #2b547e;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+ol a:hover {
+    text-decoration: underline;
+}
